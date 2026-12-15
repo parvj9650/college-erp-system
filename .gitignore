@@ -1,0 +1,21 @@
+# Secrets
+config.properties
+.env
+
+# Build output
+target/
+out/
+*.class
+
+# Database backups
+*_backup.sql
+
+# IDE and OS files
+.idea/
+*.iml
+.vscode/
+.settings/
+.classpath
+.project
+.DS_Store
+Thumbs.db
